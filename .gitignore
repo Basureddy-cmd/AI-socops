@@ -26,6 +26,7 @@ wheels/
 # Flask
 instance/
 .webassets-cache
+rag_db/
 
 # Environment
 .venv
