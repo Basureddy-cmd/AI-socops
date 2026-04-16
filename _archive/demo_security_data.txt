@@ -1,0 +1,16 @@
+SOC Security Incident Analysis
+
+Recent Security Events:
+- SSH brute force attack detected: User root failed to login via SSH from IP 192.168.1.100. Multiple failed attempts detected.
+- Suspicious web activity detected: Web server detected multiple requests from suspicious IP 10.0.0.50 with unusual user agent patterns.
+- Malware detection alert: Antivirus detected suspicious file activity: C:\temp\malware.exe with signature known to be associated with APT group.
+- Privilege escalation attempt: User admin attempted to escalate privileges using sudo command on database server.
+- File integrity monitoring alert: Critical system file /etc/passwd was modified by unauthorized user.
+
+Incident Analysis:
+- Ssh Brute Force: Confidence 85%, Risk Score 75
+  MITRE Techniques: T1110.001, T1021.002
+  Pattern: Credential Access
+- Web Attack: Confidence 70%, Risk Score 60
+  MITRE Techniques: T1190, T1590.003
+  Pattern: Initial Access

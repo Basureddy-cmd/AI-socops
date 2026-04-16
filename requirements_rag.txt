@@ -1,0 +1,11 @@
+# RAG Server Requirements
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+langchain==0.1.0
+langchain-community==0.0.13
+chromadb==0.4.18
+sentence-transformers==2.2.2
+ollama==0.1.7
+requests==2.31.0
+pydantic==2.5.0
+python-multipart==0.0.6

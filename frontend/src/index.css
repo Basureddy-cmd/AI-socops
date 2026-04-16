@@ -1,0 +1,410 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark Theme Only */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #1b1a19;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+code {
+  font-family: 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #252423;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #605e5c;
+  border-radius: 6px;
+  border: 2px solid #252423;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #797775;
+}
+
+/* Acrylic Effect */
+.ms-acrylic {
+  background: rgba(37, 36, 35, 0.7);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+}
+
+/* Card */
+.ms-card {
+  background: #252423;
+  border: 1px solid #323130;
+  border-radius: 4px;
+  box-shadow: 0 1.6px 3.6px 0 rgba(0,0,0,.132), 0 0.3px 0.9px 0 rgba(0,0,0,.108);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ms-card:hover {
+  box-shadow: 0 6.4px 14.4px 0 rgba(0,0,0,.132), 0 1.2px 3.6px 0 rgba(0,0,0,.108);
+  transform: translateY(-2px);
+}
+
+/* Button */
+.ms-button {
+  background: #0078d4;
+  color: #ffffff;
+  border: none;
+  border-radius: 2px;
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  box-shadow: 0 1.6px 3.6px 0 rgba(0,0,0,.132);
+}
+
+.ms-button:hover {
+  background: #106ebe;
+  box-shadow: 0 3.2px 7.2px 0 rgba(0,0,0,.132);
+}
+
+.ms-button:active {
+  background: #005a9e;
+  transform: scale(0.98);
+}
+
+/* Input */
+.ms-input {
+  background: #323130;
+  border: 1px solid #605e5c;
+  border-radius: 2px;
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+/* Login page motion */
+@keyframes loginFloatA {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(40px, -24px, 0) scale(1.05); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes loginFloatB {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-32px, 24px, 0) scale(0.96); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.login-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(40px);
+  opacity: 0.25;
+}
+
+.login-orb-a {
+  width: 360px;
+  height: 360px;
+  top: -120px;
+  left: -80px;
+  background: radial-gradient(circle, #7e22ce 0%, transparent 70%);
+  animation: loginFloatA 12s ease-in-out infinite;
+}
+
+.login-orb-b {
+  width: 420px;
+  height: 420px;
+  bottom: -160px;
+  right: -100px;
+  background: radial-gradient(circle, #2563eb 0%, transparent 70%);
+  animation: loginFloatB 14s ease-in-out infinite;
+}
+
+.login-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(circle at center, black 25%, transparent 85%);
+}
+
+.ms-input:focus {
+  outline: none;
+  border-color: #0078d4;
+  box-shadow: 0 0 0 1px #0078d4;
+}
+
+/* Badge */
+.ms-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.ms-badge-critical {
+  background: rgba(209, 52, 56, 0.2);
+  color: #f1707b;
+  border: 1px solid rgba(209, 52, 56, 0.4);
+}
+
+.ms-badge-high {
+  background: rgba(255, 185, 0, 0.2);
+  color: #ffb900;
+  border: 1px solid rgba(255, 185, 0, 0.4);
+}
+
+.ms-badge-medium {
+  background: rgba(16, 124, 16, 0.2);
+  color: #6bb700;
+  border: 1px solid rgba(16, 124, 16, 0.4);
+}
+
+.ms-badge-low {
+  background: rgba(0, 120, 212, 0.2);
+  color: #4cc2ff;
+  border: 1px solid rgba(0, 120, 212, 0.4);
+}
+
+/* Divider */
+.ms-divider {
+  height: 1px;
+  background: #323130;
+  border: none;
+  margin: 16px 0;
+}
+
+/* Reveal Effect */
+.ms-reveal {
+  position: relative;
+  overflow: hidden;
+}
+
+.ms-reveal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255,255,255,0.1) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.ms-reveal:hover::before {
+  opacity: 1;
+}
+
+/* Typography */
+.ms-text-hero {
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 52px;
+}
+
+.ms-text-title {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.ms-text-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.ms-text-body {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.ms-text-caption {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #a19f9d;
+}
+
+/* Animations */
+@keyframes ms-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ms-animate-in {
+  animation: ms-fade-in 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Focus Indicator */
+*:focus-visible {
+  outline: 2px solid #0078d4;
+  outline-offset: 2px;
+}
+
+/* Force dark backgrounds on all elements */
+* {
+  border-color: #323130;
+}
+
+/* Ensure charts have dark backgrounds */
+.recharts-surface {
+  background: transparent !important;
+}
+
+.recharts-wrapper {
+  background: transparent !important;
+}
+
+.recharts-legend-wrapper {
+  color: #ffffff !important;
+}
+
+.recharts-default-legend {
+  color: #ffffff !important;
+}
+
+.recharts-legend-item-text {
+  color: #ffffff !important;
+}
+
+/* Case workspace tokens (TheHive-like density) */
+:root {
+  --case-radius: 2px;
+  --case-chip-min-h: 18px;
+  --case-toolbar-min-h: 28px;
+  --case-meta-font: 11px;
+}
+
+@layer components {
+  .case-workspace-tab {
+    @apply px-4 py-2 text-xs font-semibold border-b-2 border-transparent transition-colors;
+    @apply text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300;
+  }
+
+  .case-workspace-tab-active {
+    @apply border-blue-500 text-blue-600 dark:text-blue-400;
+  }
+
+  .case-toolbar-btn {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-2.5 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-800 dark:text-gray-200;
+    @apply hover:bg-gray-50 dark:hover:bg-gray-700/90 transition-colors;
+  }
+
+  .case-toolbar-btn-primary {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-3 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-blue-600 bg-blue-600 text-white hover:bg-blue-700 dark:hover:bg-blue-600 transition-colors;
+  }
+
+  /* Standardized enterprise button variants (no inline bg-* scattered in pages). */
+  .case-toolbar-btn-success {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-3 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-green-600 bg-green-600 text-white hover:bg-green-700 dark:hover:bg-green-600 transition-colors;
+  }
+
+  .case-toolbar-btn-warning {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-3 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-orange-600 bg-orange-600 text-white hover:bg-orange-700 dark:hover:bg-orange-600 transition-colors;
+  }
+
+  .case-toolbar-btn-danger {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-3 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-red-600 bg-red-600 text-white hover:bg-red-700 dark:hover:bg-red-600 transition-colors;
+  }
+
+  .case-toolbar-btn-purple {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-3 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-purple-600 bg-purple-600 text-white hover:bg-purple-700 dark:hover:bg-purple-600 transition-colors;
+  }
+
+  .case-toolbar-btn-neutral {
+    @apply inline-flex items-center justify-center gap-1.5 min-h-[28px] px-3 py-1 text-xs font-semibold rounded-sm;
+    @apply border border-gray-600 bg-gray-600 text-white hover:bg-gray-700 dark:hover:bg-gray-600 transition-colors;
+  }
+
+  .case-connection-pill {
+    @apply inline-flex items-center text-[11px] font-semibold leading-none px-2 py-1 rounded-sm border border-transparent;
+  }
+
+  .case-filter-control {
+    @apply h-7 min-h-[28px] text-xs px-2 rounded-sm border border-gray-300 dark:border-gray-600;
+    @apply bg-white dark:bg-gray-800 text-gray-900 dark:text-white;
+  }
+
+  .case-inline-action {
+    @apply inline-flex items-center justify-center gap-1 min-h-[24px] px-2 py-0.5 text-[11px] font-semibold rounded-sm;
+    @apply border border-transparent text-white transition-colors;
+  }
+
+  .case-inline-action-success {
+    @apply case-inline-action bg-green-600 hover:bg-green-700 border-green-600;
+  }
+
+  .case-inline-action-warning {
+    @apply case-inline-action bg-orange-600 hover:bg-orange-700 border-orange-600;
+  }
+
+  .case-inline-action-danger {
+    @apply case-inline-action bg-red-600 hover:bg-red-700 border-red-600;
+  }
+
+  .case-inline-action-neutral {
+    @apply case-inline-action bg-gray-600 hover:bg-gray-700 border-gray-600;
+  }
+
+  .case-inline-action-purple {
+    @apply case-inline-action bg-purple-600 hover:bg-purple-700 border-purple-600;
+  }
+
+  .case-inline-action-primary {
+    @apply case-inline-action bg-blue-600 hover:bg-blue-700 border-blue-600;
+  }
+
+  .case-inline-menu-item {
+    @apply block w-full text-left text-[11px] px-2 py-1 rounded-sm transition-colors;
+    @apply hover:bg-gray-100 dark:hover:bg-gray-700;
+  }
+}
+
+/* TheHive-like dense analyst tables */
+.dense-table th {
+  padding: 0.45rem 0.5rem;
+  font-size: var(--case-meta-font);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.dense-table td {
+  padding: 0.4rem 0.5rem;
+  font-size: 13px;
+}

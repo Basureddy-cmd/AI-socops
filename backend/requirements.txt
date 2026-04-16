@@ -1,0 +1,11 @@
+Flask==3.0.0
+flask-cors==4.0.0
+requests==2.31.0
+urllib3==2.1.0
+flask-caching==2.1.0
+schedule==1.2.0
+APScheduler==3.10.4
+
+# Database dependencies for Incident Management
+SQLAlchemy==2.0.23
+psycopg2-binary==2.9.9

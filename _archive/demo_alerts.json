@@ -1,0 +1,97 @@
+[
+  {
+    "id": "alert_001",
+    "rule": {
+      "id": 5501,
+      "level": 12,
+      "description": "SSH brute force attack detected"
+    },
+    "agent": {
+      "id": "001",
+      "name": "web-server-01"
+    },
+    "timestamp": "2026-04-02T11:56:36.846488",
+    "full_log": "User root failed to login via SSH from IP 192.168.1.100. Multiple failed attempts detected.",
+    "data": {
+      "srcip": "192.168.1.100",
+      "user": "root",
+      "authentication_method": "ssh"
+    }
+  },
+  {
+    "id": "alert_002",
+    "rule": {
+      "id": 5502,
+      "level": 8,
+      "description": "Suspicious web activity detected"
+    },
+    "agent": {
+      "id": "002",
+      "name": "web-server-02"
+    },
+    "timestamp": "2026-04-02T12:56:36.846488",
+    "full_log": "Web server detected multiple requests from suspicious IP 10.0.0.50 with unusual user agent patterns.",
+    "data": {
+      "srcip": "10.0.0.50",
+      "url": "/admin/login",
+      "user_agent": "sqlmap/1.0"
+    }
+  },
+  {
+    "id": "alert_003",
+    "rule": {
+      "id": 5503,
+      "level": 15,
+      "description": "Malware detection alert"
+    },
+    "agent": {
+      "id": "003",
+      "name": "workstation-01"
+    },
+    "timestamp": "2026-04-02T13:26:36.846488",
+    "full_log": "Antivirus detected suspicious file activity: C:\\temp\\malware.exe with signature known to be associated with APT group.",
+    "data": {
+      "file": "C:\\temp\\malware.exe",
+      "hash": "a1b2c3d4e5f6",
+      "threat_level": "critical"
+    }
+  },
+  {
+    "id": "alert_004",
+    "rule": {
+      "id": 5504,
+      "level": 10,
+      "description": "Privilege escalation attempt"
+    },
+    "agent": {
+      "id": "004",
+      "name": "database-server-01"
+    },
+    "timestamp": "2026-04-02T13:41:36.846488",
+    "full_log": "User admin attempted to escalate privileges using sudo command on database server.",
+    "data": {
+      "user": "admin",
+      "command": "sudo su -",
+      "srcip": "192.168.1.25"
+    }
+  },
+  {
+    "id": "alert_005",
+    "rule": {
+      "id": 5505,
+      "level": 7,
+      "description": "File integrity monitoring alert"
+    },
+    "agent": {
+      "id": "005",
+      "name": "file-server-01"
+    },
+    "timestamp": "2026-04-02T13:11:36.846488",
+    "full_log": "Critical system file /etc/passwd was modified by unauthorized user.",
+    "data": {
+      "file": "/etc/passwd",
+      "user": "unknown",
+      "action": "modify"
+    }
+  }
+]

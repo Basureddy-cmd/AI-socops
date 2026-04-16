@@ -1,0 +1,158 @@
+{
+  "WAZUH-60104-115+0530-0": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:41.429700",
+    "status": "read"
+  },
+  "WAZUH-60104-045+0530-1": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:41.765334",
+    "status": "read"
+  },
+  "WAZUH-60104-954+0530-2": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:42.161881",
+    "status": "read"
+  },
+  "WAZUH-60104-853+0530-3": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:42.531084",
+    "status": "read"
+  },
+  "WAZUH-60104-049+0530-7": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:42.919432",
+    "status": "read"
+  },
+  "WAZUH-60104-989+0530-8": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:43.297077",
+    "status": "read"
+  },
+  "WAZUH-60104-646+0530-9": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:43.666175",
+    "status": "read"
+  },
+  "WAZUH-60104-546+0530-10": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:27:44.040029",
+    "status": "read"
+  },
+  "WAZUH-60104-115+0530-2": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:41.901457",
+    "status": "read"
+  },
+  "WAZUH-60104-045+0530-3": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:42.271923",
+    "status": "read"
+  },
+  "WAZUH-60104-954+0530-4": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:42.665576",
+    "status": "read"
+  },
+  "WAZUH-60104-853+0530-5": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:43.039011",
+    "status": "read"
+  },
+  "WAZUH-60104-049+0530-9": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:43.434588",
+    "status": "read"
+  },
+  "WAZUH-60104-989+0530-10": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:43.902604",
+    "status": "read"
+  },
+  "WAZUH-60104-646+0530-11": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:44.265290",
+    "status": "read"
+  },
+  "WAZUH-60104-546+0530-12": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:44.636590",
+    "status": "read"
+  },
+  "WAZUH-60104-589+0530-27": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:45.036674",
+    "status": "read"
+  },
+  "WAZUH-60104-589+0530-28": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:45.438644",
+    "status": "read"
+  },
+  "WAZUH-60104-037+0530-29": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:45.847320",
+    "status": "read"
+  },
+  "WAZUH-60104-977+0530-30": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:46.243971",
+    "status": "read"
+  },
+  "WAZUH-60104-034+0530-33": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:46.649146",
+    "status": "read"
+  },
+  "WAZUH-60104-975+0530-34": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:47.073838",
+    "status": "read"
+  },
+  "WAZUH-60104-030+0530-35": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:47.474880",
+    "status": "read"
+  },
+  "WAZUH-60104-929+0530-36": {
+    "read_by": "analyst",
+    "action": "false_positive",
+    "timestamp": "2026-04-07T12:29:47.869485",
+    "status": "read"
+  },
+  "WAZUH-550-4WoGkJ0BRNDh": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-15T08:22:54.884453",
+    "status": "read"
+  },
+  "WAZUH-92910-wmtAkJ0BRNDh": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-15T08:28:55.949013",
+    "status": "read"
+  }
+}

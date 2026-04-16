@@ -1,0 +1,14 @@
+{
+  "total_alerts": 0,
+  "alerts_by_severity": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0
+  },
+  "alerts_by_rule": {},
+  "last_alert": null,
+  "first_alert": null,
+  "integration_active": false,
+  "top_rules": []
+}

@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  # RAG Server
+  rag-server:
+    build: .
+    container_name: soc-rag-server
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./rag_db:/app/rag_db
+      - ./logs:/app/logs
+    environment:
+      - OLLAMA_HOST=host.docker.internal
+      - WAZUH_API=https://103.139.59.211:55000
+      - WAZUH_USER=wazuh
+      - WAZUH_PASSWORD=Lm29g9qgX6CPnRDDzVsmcnuS+yxqiVLV
+    depends_on:
+      - chromadb
+      - ollama
+
+  # ChromaDB Vector Database
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: soc-chromadb
+    ports:
+      - "8001:8000"
+    volumes:
+      - chromadb_data:/chroma/chroma
+    environment:
+      - CHROMA_SERVER_HOST=0.0.0.0
+      - CHROMA_SERVER_HTTP_PORT=8000
+
+  # Ollama LLM
+  ollama:
+    image: ollama/ollama:latest
+    container_name: soc-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+    pull_policy: always
+
+volumes:
+  chromadb_data:
+  ollama_data:
+  rag_db:
+  logs:
+
+networks:
+  default:
+    driver: bridge

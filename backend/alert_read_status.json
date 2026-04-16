@@ -1,0 +1,2960 @@
+{
+  "WAZUH-550-lvwg5pwB": {
+    "read_by": "current_user",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T07:49:26.812113",
+    "status": "read"
+  },
+  "WAZUH-550-WPzg5ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:25:44.630533",
+    "status": "read"
+  },
+  "WAZUH-510-C_y15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:19.480878",
+    "status": "read"
+  },
+  "WAZUH-510-DPy15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:21.465789",
+    "status": "read"
+  },
+  "WAZUH-510-Dfy15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:24.811995",
+    "status": "read"
+  },
+  "WAZUH-510-E_y15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:26.989596",
+    "status": "read"
+  },
+  "WAZUH-510-Cfy15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:29.802384",
+    "status": "read"
+  },
+  "WAZUH-510-CPy15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:32.247084",
+    "status": "read"
+  },
+  "WAZUH-510-B_y15ZwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:34.323279",
+    "status": "read"
+  },
+  "WAZUH-533-7fwh5pwB": {
+    "read_by": "quick_dismiss",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:47:43.223251",
+    "status": "read"
+  },
+  "WAZUH-510-EPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:26.486809",
+    "status": "read"
+  },
+  "WAZUH-510-FPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:26.839151",
+    "status": "read"
+  },
+  "WAZUH-510-Efy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:27.230637",
+    "status": "read"
+  },
+  "WAZUH-510-Ffy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:27.606146",
+    "status": "read"
+  },
+  "WAZUH-510-Dvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:27.980917",
+    "status": "read"
+  },
+  "WAZUH-510-D_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:28.320880",
+    "status": "read"
+  },
+  "WAZUH-510-Evy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:28.671770",
+    "status": "read"
+  },
+  "WAZUH-510-Bfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:29.021097",
+    "status": "read"
+  },
+  "WAZUH-510-Bvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:29.361880",
+    "status": "read"
+  },
+  "WAZUH-510-_vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:29.720980",
+    "status": "read"
+  },
+  "WAZUH-510-Afy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:30.071339",
+    "status": "read"
+  },
+  "WAZUH-510-Avy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:30.448875",
+    "status": "read"
+  },
+  "WAZUH-510--_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:31.259454",
+    "status": "read"
+  },
+  "WAZUH-510-_Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:31.621205",
+    "status": "read"
+  },
+  "WAZUH-510-_fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:31.961875",
+    "status": "read"
+  },
+  "WAZUH-510-__y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:32.595633",
+    "status": "read"
+  },
+  "WAZUH-510-APy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:32.951567",
+    "status": "read"
+  },
+  "WAZUH-510-A_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:33.301601",
+    "status": "read"
+  },
+  "WAZUH-510-BPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:33.656012",
+    "status": "read"
+  },
+  "WAZUH-510-Cvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:34.003010",
+    "status": "read"
+  },
+  "WAZUH-510-7_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:34.351813",
+    "status": "read"
+  },
+  "WAZUH-510-8Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:34.706099",
+    "status": "read"
+  },
+  "WAZUH-510-8fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:35.084967",
+    "status": "read"
+  },
+  "WAZUH-510-8vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:35.438731",
+    "status": "read"
+  },
+  "WAZUH-510-9fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:35.803878",
+    "status": "read"
+  },
+  "WAZUH-510-9_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:36.145869",
+    "status": "read"
+  },
+  "WAZUH-510-7vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:36.486854",
+    "status": "read"
+  },
+  "WAZUH-510-8_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:36.821294",
+    "status": "read"
+  },
+  "WAZUH-510-9vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:37.165498",
+    "status": "read"
+  },
+  "WAZUH-510--Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:37.536978",
+    "status": "read"
+  },
+  "WAZUH-510--fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:37.901470",
+    "status": "read"
+  },
+  "WAZUH-510--vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:38.245645",
+    "status": "read"
+  },
+  "WAZUH-510-6vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:38.605804",
+    "status": "read"
+  },
+  "WAZUH-510-7Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:38.964547",
+    "status": "read"
+  },
+  "WAZUH-510-7fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:39.302494",
+    "status": "read"
+  },
+  "WAZUH-510-5Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:39.643086",
+    "status": "read"
+  },
+  "WAZUH-510-5fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:40.021309",
+    "status": "read"
+  },
+  "WAZUH-510-5_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:40.362852",
+    "status": "read"
+  },
+  "WAZUH-510-6Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:40.706181",
+    "status": "read"
+  },
+  "WAZUH-510-6_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:56:41.052589",
+    "status": "read"
+  },
+  "WAZUH-510-5vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:07.965832",
+    "status": "read"
+  },
+  "WAZUH-510-6fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:08.495783",
+    "status": "read"
+  },
+  "WAZUH-510-9Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:08.926310",
+    "status": "read"
+  },
+  "WAZUH-510-3fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:09.338990",
+    "status": "read"
+  },
+  "WAZUH-510-3vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:09.770449",
+    "status": "read"
+  },
+  "WAZUH-510-4_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:10.223695",
+    "status": "read"
+  },
+  "WAZUH-510-2fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:10.941734",
+    "status": "read"
+  },
+  "WAZUH-510-2vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:11.421004",
+    "status": "read"
+  },
+  "WAZUH-510-4Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:11.906945",
+    "status": "read"
+  },
+  "WAZUH-510-4vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:12.372862",
+    "status": "read"
+  },
+  "WAZUH-510-3Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:12.826937",
+    "status": "read"
+  },
+  "WAZUH-510-3_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:13.247075",
+    "status": "read"
+  },
+  "WAZUH-510-4fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:13.733582",
+    "status": "read"
+  },
+  "WAZUH-510-0fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:14.182150",
+    "status": "read"
+  },
+  "WAZUH-510-1Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:14.635622",
+    "status": "read"
+  },
+  "WAZUH-510-2_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:15.070607",
+    "status": "read"
+  },
+  "WAZUH-510-1vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:15.630369",
+    "status": "read"
+  },
+  "WAZUH-510-0_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:16.216989",
+    "status": "read"
+  },
+  "WAZUH-510-1fy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:16.682269",
+    "status": "read"
+  },
+  "WAZUH-510-1_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:17.132407",
+    "status": "read"
+  },
+  "WAZUH-510-zfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:17.571183",
+    "status": "read"
+  },
+  "WAZUH-510-0Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:18.020412",
+    "status": "read"
+  },
+  "WAZUH-510-zPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:18.476334",
+    "status": "read"
+  },
+  "WAZUH-510-zvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:18.908702",
+    "status": "read"
+  },
+  "WAZUH-510-yvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:19.460022",
+    "status": "read"
+  },
+  "WAZUH-510-0vy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:19.958341",
+    "status": "read"
+  },
+  "WAZUH-510-2Py15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:20.449406",
+    "status": "read"
+  },
+  "WAZUH-510-y_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:20.933559",
+    "status": "read"
+  },
+  "WAZUH-510-xvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:21.443617",
+    "status": "read"
+  },
+  "WAZUH-510-yPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:21.889000",
+    "status": "read"
+  },
+  "WAZUH-510-w_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:22.388440",
+    "status": "read"
+  },
+  "WAZUH-510-xfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:22.912631",
+    "status": "read"
+  },
+  "WAZUH-510-yfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:23.346972",
+    "status": "read"
+  },
+  "WAZUH-510-x_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:23.817495",
+    "status": "read"
+  },
+  "WAZUH-510-wvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:24.411805",
+    "status": "read"
+  },
+  "WAZUH-510-wfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:24.899468",
+    "status": "read"
+  },
+  "WAZUH-510-z_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:25.392790",
+    "status": "read"
+  },
+  "WAZUH-510-tfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:25.918205",
+    "status": "read"
+  },
+  "WAZUH-510-u_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:26.444544",
+    "status": "read"
+  },
+  "WAZUH-510-vvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:26.911937",
+    "status": "read"
+  },
+  "WAZUH-510-t_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:27.345909",
+    "status": "read"
+  },
+  "WAZUH-510-ufy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:27.767074",
+    "status": "read"
+  },
+  "WAZUH-510-v_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:28.275083",
+    "status": "read"
+  },
+  "WAZUH-510-xPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:28.746993",
+    "status": "read"
+  },
+  "WAZUH-510-tvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:29.220956",
+    "status": "read"
+  },
+  "WAZUH-510-uPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:29.711883",
+    "status": "read"
+  },
+  "WAZUH-510-uvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:30.197144",
+    "status": "read"
+  },
+  "WAZUH-510-vPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:30.633618",
+    "status": "read"
+  },
+  "WAZUH-510-wPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:31.095027",
+    "status": "read"
+  },
+  "WAZUH-510-qvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:57:31.784959",
+    "status": "read"
+  },
+  "WAZUH-510-svy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:41.653689",
+    "status": "read"
+  },
+  "WAZUH-510-s_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:42.142421",
+    "status": "read"
+  },
+  "WAZUH-510-rvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:42.644797",
+    "status": "read"
+  },
+  "WAZUH-510-sPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:43.139074",
+    "status": "read"
+  },
+  "WAZUH-510-tPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:43.621297",
+    "status": "read"
+  },
+  "WAZUH-510-q_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:44.094572",
+    "status": "read"
+  },
+  "WAZUH-510-rPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:44.644460",
+    "status": "read"
+  },
+  "WAZUH-510-r_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:45.111588",
+    "status": "read"
+  },
+  "WAZUH-510-sfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:45.582596",
+    "status": "read"
+  },
+  "WAZUH-510-n_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:46.116646",
+    "status": "read"
+  },
+  "WAZUH-510-ovy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:46.561602",
+    "status": "read"
+  },
+  "WAZUH-510-o_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:47.071344",
+    "status": "read"
+  },
+  "WAZUH-510-pfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:47.510168",
+    "status": "read"
+  },
+  "WAZUH-510-p_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:47.949454",
+    "status": "read"
+  },
+  "WAZUH-510-qPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:48.438733",
+    "status": "read"
+  },
+  "WAZUH-510-vfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:48.921355",
+    "status": "read"
+  },
+  "WAZUH-510-ofy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:49.449210",
+    "status": "read"
+  },
+  "WAZUH-510-pvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:49.924723",
+    "status": "read"
+  },
+  "WAZUH-510-oPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:50.357967",
+    "status": "read"
+  },
+  "WAZUH-510-qfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:50.824161",
+    "status": "read"
+  },
+  "WAZUH-510-lPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:51.347533",
+    "status": "read"
+  },
+  "WAZUH-510-lfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:51.780289",
+    "status": "read"
+  },
+  "WAZUH-510-l_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:52.384875",
+    "status": "read"
+  },
+  "WAZUH-510-mfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:52.847950",
+    "status": "read"
+  },
+  "WAZUH-510-nvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:53.353113",
+    "status": "read"
+  },
+  "WAZUH-510-kvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:53.811757",
+    "status": "read"
+  },
+  "WAZUH-510-lvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:54.236672",
+    "status": "read"
+  },
+  "WAZUH-510-mPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:54.711529",
+    "status": "read"
+  },
+  "WAZUH-510-nPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:55.159916",
+    "status": "read"
+  },
+  "WAZUH-510-nfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:55.686749",
+    "status": "read"
+  },
+  "WAZUH-510-k_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:56.321083",
+    "status": "read"
+  },
+  "WAZUH-510-mvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:56.871073",
+    "status": "read"
+  },
+  "WAZUH-510-m_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:57.361564",
+    "status": "read"
+  },
+  "WAZUH-510-h_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:57.857025",
+    "status": "read"
+  },
+  "WAZUH-510-ify15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:58.357446",
+    "status": "read"
+  },
+  "WAZUH-510-ivy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:58.849467",
+    "status": "read"
+  },
+  "WAZUH-510-jvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:59.323911",
+    "status": "read"
+  },
+  "WAZUH-510-iPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:58:59.795963",
+    "status": "read"
+  },
+  "WAZUH-510-i_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:00.269701",
+    "status": "read"
+  },
+  "WAZUH-510-jfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:00.735130",
+    "status": "read"
+  },
+  "WAZUH-510-jPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:01.223138",
+    "status": "read"
+  },
+  "WAZUH-510-j_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:01.752799",
+    "status": "read"
+  },
+  "WAZUH-510-kPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:02.258695",
+    "status": "read"
+  },
+  "WAZUH-510-kfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:02.776328",
+    "status": "read"
+  },
+  "WAZUH-510-hfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:03.269863",
+    "status": "read"
+  },
+  "WAZUH-510-hvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:03.724131",
+    "status": "read"
+  },
+  "WAZUH-510-gvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:04.229308",
+    "status": "read"
+  },
+  "WAZUH-510-hPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:04.726359",
+    "status": "read"
+  },
+  "WAZUH-510-pPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T08:59:05.295820",
+    "status": "read"
+  },
+  "WAZUH-510-Uvy15ZwB": {
+    "read_by": "current_user",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:01:34.384006",
+    "status": "read"
+  },
+  "WAZUH-510-g_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:50.544826",
+    "status": "read"
+  },
+  "WAZUH-510-d_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:51.066531",
+    "status": "read"
+  },
+  "WAZUH-510-f_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:51.500152",
+    "status": "read"
+  },
+  "WAZUH-510-gPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:51.980795",
+    "status": "read"
+  },
+  "WAZUH-510-dPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:52.445289",
+    "status": "read"
+  },
+  "WAZUH-510-e_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:52.907419",
+    "status": "read"
+  },
+  "WAZUH-510-fPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:53.747121",
+    "status": "read"
+  },
+  "WAZUH-510-ffy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:54.552640",
+    "status": "read"
+  },
+  "WAZUH-510-fvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:56.327689",
+    "status": "read"
+  },
+  "WAZUH-510-gfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:56.804437",
+    "status": "read"
+  },
+  "WAZUH-510-ePy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:57.263688",
+    "status": "read"
+  },
+  "WAZUH-510-efy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:57.792936",
+    "status": "read"
+  },
+  "WAZUH-510-evy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:58.343810",
+    "status": "read"
+  },
+  "WAZUH-510-bvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:58.813010",
+    "status": "read"
+  },
+  "WAZUH-510-dvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:59.332125",
+    "status": "read"
+  },
+  "WAZUH-510-c_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:19:59.822067",
+    "status": "read"
+  },
+  "WAZUH-510-dfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:00.327375",
+    "status": "read"
+  },
+  "WAZUH-510-bPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:00.808068",
+    "status": "read"
+  },
+  "WAZUH-510-bfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:01.325349",
+    "status": "read"
+  },
+  "WAZUH-510-b_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:02.059409",
+    "status": "read"
+  },
+  "WAZUH-510-cvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:02.534914",
+    "status": "read"
+  },
+  "WAZUH-510-aPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:03.286636",
+    "status": "read"
+  },
+  "WAZUH-510-a_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:03.718461",
+    "status": "read"
+  },
+  "WAZUH-510-Zvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:04.128121",
+    "status": "read"
+  },
+  "WAZUH-510-Z_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:04.633424",
+    "status": "read"
+  },
+  "WAZUH-510-cfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:05.083463",
+    "status": "read"
+  },
+  "WAZUH-510-Zfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:05.579459",
+    "status": "read"
+  },
+  "WAZUH-510-afy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:06.052930",
+    "status": "read"
+  },
+  "WAZUH-510-avy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:06.535796",
+    "status": "read"
+  },
+  "WAZUH-510-cPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:06.979907",
+    "status": "read"
+  },
+  "WAZUH-510-Y_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:07.475952",
+    "status": "read"
+  },
+  "WAZUH-510-Xvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:07.984709",
+    "status": "read"
+  },
+  "WAZUH-510-X_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:08.585607",
+    "status": "read"
+  },
+  "WAZUH-510-ZPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:09.006684",
+    "status": "read"
+  },
+  "WAZUH-510-YPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:09.450400",
+    "status": "read"
+  },
+  "WAZUH-510-Yfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:09.904744",
+    "status": "read"
+  },
+  "WAZUH-510-Yvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:10.425306",
+    "status": "read"
+  },
+  "WAZUH-510-V_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:10.928967",
+    "status": "read"
+  },
+  "WAZUH-510-W_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:11.378012",
+    "status": "read"
+  },
+  "WAZUH-510-Xfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:12.148058",
+    "status": "read"
+  },
+  "WAZUH-510-Wfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:12.656278",
+    "status": "read"
+  },
+  "WAZUH-510-Wvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:13.127809",
+    "status": "read"
+  },
+  "WAZUH-510-WPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:13.951875",
+    "status": "read"
+  },
+  "WAZUH-510-XPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:14.391938",
+    "status": "read"
+  },
+  "WAZUH-510-Tvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:14.846767",
+    "status": "read"
+  },
+  "WAZUH-510-Ufy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:15.368897",
+    "status": "read"
+  },
+  "WAZUH-510-U_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:15.871060",
+    "status": "read"
+  },
+  "WAZUH-510-VPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:16.399967",
+    "status": "read"
+  },
+  "WAZUH-510-S_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:20:16.880480",
+    "status": "read"
+  },
+  "WAZUH-510-rfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:21:38.762972",
+    "status": "read"
+  },
+  "WAZUH-510-TPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:15.570999",
+    "status": "read"
+  },
+  "WAZUH-510-Tfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:15.972725",
+    "status": "read"
+  },
+  "WAZUH-510-UPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:16.392180",
+    "status": "read"
+  },
+  "WAZUH-510-Vvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:16.819539",
+    "status": "read"
+  },
+  "WAZUH-510-T_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:17.220527",
+    "status": "read"
+  },
+  "WAZUH-510-Vfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:17.716904",
+    "status": "read"
+  },
+  "WAZUH-510-RPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:18.160025",
+    "status": "read"
+  },
+  "WAZUH-510-Rfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:19.674080",
+    "status": "read"
+  },
+  "WAZUH-510-Rvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:20.169819",
+    "status": "read"
+  },
+  "WAZUH-510-SPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:20.622211",
+    "status": "read"
+  },
+  "WAZUH-510-Svy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:21.188072",
+    "status": "read"
+  },
+  "WAZUH-510-Sfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:21.694530",
+    "status": "read"
+  },
+  "WAZUH-510-R_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:22.194580",
+    "status": "read"
+  },
+  "WAZUH-510-Qfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:22.643050",
+    "status": "read"
+  },
+  "WAZUH-510-Qvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:23.150165",
+    "status": "read"
+  },
+  "WAZUH-510-Q_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:23.679281",
+    "status": "read"
+  },
+  "WAZUH-510-Ovy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:24.145991",
+    "status": "read"
+  },
+  "WAZUH-510-O_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:24.619896",
+    "status": "read"
+  },
+  "WAZUH-510-Pvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:25.103518",
+    "status": "read"
+  },
+  "WAZUH-510-N_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:25.597017",
+    "status": "read"
+  },
+  "WAZUH-510-Ofy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:26.062556",
+    "status": "read"
+  },
+  "WAZUH-510-PPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:26.530186",
+    "status": "read"
+  },
+  "WAZUH-510-P_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:26.988711",
+    "status": "read"
+  },
+  "WAZUH-510-QPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:27.490661",
+    "status": "read"
+  },
+  "WAZUH-510-Nvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:27.951694",
+    "status": "read"
+  },
+  "WAZUH-510-NPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:28.383474",
+    "status": "read"
+  },
+  "WAZUH-510-OPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:28.915800",
+    "status": "read"
+  },
+  "WAZUH-510-M_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:29.424784",
+    "status": "read"
+  },
+  "WAZUH-510-Kvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:29.864536",
+    "status": "read"
+  },
+  "WAZUH-510-K_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:30.342570",
+    "status": "read"
+  },
+  "WAZUH-510-MPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:30.819580",
+    "status": "read"
+  },
+  "WAZUH-510-Mfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:31.303080",
+    "status": "read"
+  },
+  "WAZUH-510-LPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:31.768087",
+    "status": "read"
+  },
+  "WAZUH-510-Lfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:32.188009",
+    "status": "read"
+  },
+  "WAZUH-510-Lvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:32.654380",
+    "status": "read"
+  },
+  "WAZUH-510-L_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:33.152244",
+    "status": "read"
+  },
+  "WAZUH-510-Mvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:33.604770",
+    "status": "read"
+  },
+  "WAZUH-510-Nfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:34.115489",
+    "status": "read"
+  },
+  "WAZUH-510-Hfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:34.561704",
+    "status": "read"
+  },
+  "WAZUH-510-Ify15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:35.026829",
+    "status": "read"
+  },
+  "WAZUH-510-I_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:35.492926",
+    "status": "read"
+  },
+  "WAZUH-510-J_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:35.977312",
+    "status": "read"
+  },
+  "WAZUH-510-KPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:36.449914",
+    "status": "read"
+  },
+  "WAZUH-510-Kfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:36.923250",
+    "status": "read"
+  },
+  "WAZUH-510-Hvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:37.374159",
+    "status": "read"
+  },
+  "WAZUH-510-Ivy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:37.902436",
+    "status": "read"
+  },
+  "WAZUH-510-JPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:38.414773",
+    "status": "read"
+  },
+  "WAZUH-510-Jfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:38.920103",
+    "status": "read"
+  },
+  "WAZUH-510-HPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:39.366445",
+    "status": "read"
+  },
+  "WAZUH-510-Jvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:22:39.839832",
+    "status": "read"
+  },
+  "WAZUH-510-F_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:14.965415",
+    "status": "read"
+  },
+  "WAZUH-510-Fvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:15.428297",
+    "status": "read"
+  },
+  "WAZUH-510-G_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:15.900063",
+    "status": "read"
+  },
+  "WAZUH-510-GPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:16.529608",
+    "status": "read"
+  },
+  "WAZUH-510-Gfy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:17.000175",
+    "status": "read"
+  },
+  "WAZUH-510-Gvy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:17.492826",
+    "status": "read"
+  },
+  "WAZUH-510-H_y15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:17.902286",
+    "status": "read"
+  },
+  "WAZUH-510-IPy15ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:23:59.580587",
+    "status": "read"
+  },
+  "WAZUH-550-Svwy5ZwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:43.056116",
+    "status": "read"
+  },
+  "WAZUH-2904-B_vQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:43.523310",
+    "status": "read"
+  },
+  "WAZUH-2902-BvvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:43.915885",
+    "status": "read"
+  },
+  "WAZUH-2902-BfvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:44.288765",
+    "status": "read"
+  },
+  "WAZUH-2904--vvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:44.742033",
+    "status": "read"
+  },
+  "WAZUH-2904--fvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:45.216455",
+    "status": "read"
+  },
+  "WAZUH-2902-9vvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:45.605234",
+    "status": "read"
+  },
+  "WAZUH-2904--PvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:46.058329",
+    "status": "read"
+  },
+  "WAZUH-2902-9_vQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:46.448447",
+    "status": "read"
+  },
+  "WAZUH-2902-9fvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:46.817212",
+    "status": "read"
+  },
+  "WAZUH-2904-5_vQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:47.301939",
+    "status": "read"
+  },
+  "WAZUH-2902-5vvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:47.725235",
+    "status": "read"
+  },
+  "WAZUH-2904-5fvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:48.168153",
+    "status": "read"
+  },
+  "WAZUH-2904-4_vQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:48.619486",
+    "status": "read"
+  },
+  "WAZUH-2904-5PvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:49.045645",
+    "status": "read"
+  },
+  "WAZUH-2904-4vvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:49.492265",
+    "status": "read"
+  },
+  "WAZUH-2904-4fvQ5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:49.938997",
+    "status": "read"
+  },
+  "WAZUH-510-9PvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:50.386904",
+    "status": "read"
+  },
+  "WAZUH-510-9vvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:50.923361",
+    "status": "read"
+  },
+  "WAZUH-510-9_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:51.697015",
+    "status": "read"
+  },
+  "WAZUH-510-9fvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:52.133267",
+    "status": "read"
+  },
+  "WAZUH-510-8PvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:52.574370",
+    "status": "read"
+  },
+  "WAZUH-510-7_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:53.102970",
+    "status": "read"
+  },
+  "WAZUH-510-8fvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:53.574666",
+    "status": "read"
+  },
+  "WAZUH-510-8_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:54.147066",
+    "status": "read"
+  },
+  "WAZUH-510-8vvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:54.636540",
+    "status": "read"
+  },
+  "WAZUH-510-6fvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:55.125349",
+    "status": "read"
+  },
+  "WAZUH-510-6vvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:55.615213",
+    "status": "read"
+  },
+  "WAZUH-510-7fvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:56.097211",
+    "status": "read"
+  },
+  "WAZUH-510-7vvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:56.566767",
+    "status": "read"
+  },
+  "WAZUH-510-5_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:57.080648",
+    "status": "read"
+  },
+  "WAZUH-510-5vvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:57.630503",
+    "status": "read"
+  },
+  "WAZUH-510-6PvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:58.273329",
+    "status": "read"
+  },
+  "WAZUH-510-6_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:58.789082",
+    "status": "read"
+  },
+  "WAZUH-510-7PvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:59.223817",
+    "status": "read"
+  },
+  "WAZUH-510-4_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:27:59.730637",
+    "status": "read"
+  },
+  "WAZUH-510-hvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:12.278099",
+    "status": "read"
+  },
+  "WAZUH-510-h_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:12.814801",
+    "status": "read"
+  },
+  "WAZUH-510-hPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:13.320289",
+    "status": "read"
+  },
+  "WAZUH-510-gfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:13.825272",
+    "status": "read"
+  },
+  "WAZUH-510-g_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:14.322575",
+    "status": "read"
+  },
+  "WAZUH-510-fvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:14.803904",
+    "status": "read"
+  },
+  "WAZUH-510-gvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:15.297236",
+    "status": "read"
+  },
+  "WAZUH-510-f_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:15.755073",
+    "status": "read"
+  },
+  "WAZUH-510-gPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:16.261608",
+    "status": "read"
+  },
+  "WAZUH-510-e_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:16.759892",
+    "status": "read"
+  },
+  "WAZUH-510-fPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:17.245876",
+    "status": "read"
+  },
+  "WAZUH-510-ffvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:17.749879",
+    "status": "read"
+  },
+  "WAZUH-510-ePvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:18.256698",
+    "status": "read"
+  },
+  "WAZUH-510-efvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:18.807235",
+    "status": "read"
+  },
+  "WAZUH-510-evvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:19.234811",
+    "status": "read"
+  },
+  "WAZUH-510-dfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:19.710452",
+    "status": "read"
+  },
+  "WAZUH-510-dvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:20.234737",
+    "status": "read"
+  },
+  "WAZUH-510-d_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:20.765790",
+    "status": "read"
+  },
+  "WAZUH-510-dPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:21.221177",
+    "status": "read"
+  },
+  "WAZUH-510-c_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:21.724418",
+    "status": "read"
+  },
+  "WAZUH-510-b_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:22.227696",
+    "status": "read"
+  },
+  "WAZUH-510-cfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:22.722398",
+    "status": "read"
+  },
+  "WAZUH-510-cPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:23.242708",
+    "status": "read"
+  },
+  "WAZUH-510-cvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:23.779074",
+    "status": "read"
+  },
+  "WAZUH-510-bfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:24.295693",
+    "status": "read"
+  },
+  "WAZUH-510-bvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:24.751557",
+    "status": "read"
+  },
+  "WAZUH-510-a_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:25.239124",
+    "status": "read"
+  },
+  "WAZUH-510-bPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:25.771524",
+    "status": "read"
+  },
+  "WAZUH-510-afvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:26.297297",
+    "status": "read"
+  },
+  "WAZUH-510-avvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:26.790780",
+    "status": "read"
+  },
+  "WAZUH-510-ZvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:27.386547",
+    "status": "read"
+  },
+  "WAZUH-510-Z_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:27.888809",
+    "status": "read"
+  },
+  "WAZUH-510-aPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:28.365599",
+    "status": "read"
+  },
+  "WAZUH-510-Y_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:28.773618",
+    "status": "read"
+  },
+  "WAZUH-510-ZfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:29.496810",
+    "status": "read"
+  },
+  "WAZUH-510-YvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:30.064493",
+    "status": "read"
+  },
+  "WAZUH-510-ZPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:30.544467",
+    "status": "read"
+  },
+  "WAZUH-510-YfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:30.990067",
+    "status": "read"
+  },
+  "WAZUH-510-YPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:31.494396",
+    "status": "read"
+  },
+  "WAZUH-510-XfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:32.016602",
+    "status": "read"
+  },
+  "WAZUH-510-X_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:32.502912",
+    "status": "read"
+  },
+  "WAZUH-510-XvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:33.010182",
+    "status": "read"
+  },
+  "WAZUH-510-WvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:33.478208",
+    "status": "read"
+  },
+  "WAZUH-510-XPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:33.972212",
+    "status": "read"
+  },
+  "WAZUH-510-W_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:34.476218",
+    "status": "read"
+  },
+  "WAZUH-510-V_vB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:34.935042",
+    "status": "read"
+  },
+  "WAZUH-510-WPvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:35.365276",
+    "status": "read"
+  },
+  "WAZUH-510-WfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:35.877104",
+    "status": "read"
+  },
+  "WAZUH-510-VfvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:36.359387",
+    "status": "read"
+  },
+  "WAZUH-510-VvvB5JwB": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-03-13T09:30:36.891360",
+    "status": "read"
+  },
+  "WAZUH-510-6wmP-pwB": {
+    "read_by": "quick_false_positive",
+    "action": "false_positive",
+    "timestamp": "2026-03-17T07:29:01.881471",
+    "status": "read"
+  },
+  "WAZUH-2502-wQplTZ0B": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-02T09:19:44.972056",
+    "status": "read"
+  },
+  "WAZUH-2502-AAp5TZ0B": {
+    "read_by": "escalation_team",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-02T09:20:28.021000",
+    "status": "read"
+  },
+  "WAZUH-652-501+0530-0": {
+    "read_by": "escalation_team",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T06:00:13.525425",
+    "status": "read"
+  },
+  "WAZUH-60104-971+0530-2": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T06:00:43.522479",
+    "status": "read"
+  },
+  "WAZUH-652-851+0530-0": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T06:09:36.159473",
+    "status": "read"
+  },
+  "WAZUH-651-072+0530-13": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T06:41:32.957886",
+    "status": "read"
+  },
+  "WAZUH-652-520+0530-0": {
+    "read_by": "quick_ignore",
+    "action": "ignored",
+    "timestamp": "2026-04-03T06:47:26.562981",
+    "status": "read"
+  },
+  "WAZUH-60104-550+0530-1": {
+    "read_by": "quick_false_positive",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T06:47:54.708336",
+    "status": "read"
+  },
+  "WAZUH-5503-113+0530-73": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T06:48:55.238671",
+    "status": "read"
+  },
+  "WAZUH-751-684+0530-0": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:51.400137",
+    "status": "read"
+  },
+  "WAZUH-751-700+0530-1": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:51.835531",
+    "status": "read"
+  },
+  "WAZUH-751-700+0530-2": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:52.268273",
+    "status": "read"
+  },
+  "WAZUH-751-700+0530-3": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:52.714463",
+    "status": "read"
+  },
+  "WAZUH-751-669+0530-4": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:53.135762",
+    "status": "read"
+  },
+  "WAZUH-594-152+0530-5": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:53.634188",
+    "status": "read"
+  },
+  "WAZUH-594-152+0530-6": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:54.084785",
+    "status": "read"
+  },
+  "WAZUH-594-152+0530-7": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:54.584163",
+    "status": "read"
+  },
+  "WAZUH-594-116+0530-8": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:55.034801",
+    "status": "read"
+  },
+  "WAZUH-594-116+0530-9": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:55.532096",
+    "status": "read"
+  },
+  "WAZUH-594-081+0530-10": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:56.151699",
+    "status": "read"
+  },
+  "WAZUH-594-073+0530-11": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:56.716336",
+    "status": "read"
+  },
+  "WAZUH-594-073+0530-12": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:57.281941",
+    "status": "read"
+  },
+  "WAZUH-594-025+0530-13": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:57.937959",
+    "status": "read"
+  },
+  "WAZUH-594-025+0530-14": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:58.652374",
+    "status": "read"
+  },
+  "WAZUH-594-025+0530-15": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:05:59.360450",
+    "status": "read"
+  },
+  "WAZUH-594-990+0530-16": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:00.039906",
+    "status": "read"
+  },
+  "WAZUH-750-556+0530-17": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:00.689763",
+    "status": "read"
+  },
+  "WAZUH-750-555+0530-18": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:01.335514",
+    "status": "read"
+  },
+  "WAZUH-750-555+0530-19": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:01.984851",
+    "status": "read"
+  },
+  "WAZUH-750-555+0530-20": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:02.634455",
+    "status": "read"
+  },
+  "WAZUH-750-555+0530-21": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:03.284355",
+    "status": "read"
+  },
+  "WAZUH-594-555+0530-22": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:03.937552",
+    "status": "read"
+  },
+  "WAZUH-594-550+0530-23": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:04.592708",
+    "status": "read"
+  },
+  "WAZUH-594-549+0530-24": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:05.400861",
+    "status": "read"
+  },
+  "WAZUH-750-549+0530-25": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:06.041827",
+    "status": "read"
+  },
+  "WAZUH-594-514+0530-26": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:06.662433",
+    "status": "read"
+  },
+  "WAZUH-750-963+0530-27": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:07.300248",
+    "status": "read"
+  },
+  "WAZUH-750-963+0530-28": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:07.917781",
+    "status": "read"
+  },
+  "WAZUH-750-927+0530-29": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:08.600283",
+    "status": "read"
+  },
+  "WAZUH-750-908+0530-30": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:09.202067",
+    "status": "read"
+  },
+  "WAZUH-750-908+0530-31": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:09.827852",
+    "status": "read"
+  },
+  "WAZUH-594-872+0530-32": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:10.466312",
+    "status": "read"
+  },
+  "WAZUH-750-872+0530-33": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:11.086878",
+    "status": "read"
+  },
+  "WAZUH-750-853+0530-34": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:11.765537",
+    "status": "read"
+  },
+  "WAZUH-750-853+0530-35": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:12.407383",
+    "status": "read"
+  },
+  "WAZUH-750-853+0530-36": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:13.040590",
+    "status": "read"
+  },
+  "WAZUH-750-820+0530-37": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:13.674769",
+    "status": "read"
+  },
+  "WAZUH-750-819+0530-38": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:14.311501",
+    "status": "read"
+  },
+  "WAZUH-594-819+0530-39": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:14.999040",
+    "status": "read"
+  },
+  "WAZUH-750-819+0530-40": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:15.787393",
+    "status": "read"
+  },
+  "WAZUH-750-818+0530-41": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:16.438218",
+    "status": "read"
+  },
+  "WAZUH-750-818+0530-42": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:17.082417",
+    "status": "read"
+  },
+  "WAZUH-750-818+0530-43": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:17.696768",
+    "status": "read"
+  },
+  "WAZUH-750-818+0530-44": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:18.331064",
+    "status": "read"
+  },
+  "WAZUH-594-817+0530-45": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:18.972748",
+    "status": "read"
+  },
+  "WAZUH-750-817+0530-46": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:19.582644",
+    "status": "read"
+  },
+  "WAZUH-750-636+0530-47": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:20.333393",
+    "status": "read"
+  },
+  "WAZUH-750-636+0530-48": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:20.949694",
+    "status": "read"
+  },
+  "WAZUH-750-636+0530-49": {
+    "read_by": "bulk_update",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:06:21.595982",
+    "status": "read"
+  },
+  "WAZUH-60104-601+0530-0": {
+    "read_by": "current_user",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:16:24.359363",
+    "status": "read"
+  },
+  "WAZUH-5710-669+0530-6": {
+    "read_by": "escalation_team",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T07:16:38.116801",
+    "status": "read"
+  },
+  "WAZUH-5760-104+0530-1": {
+    "read_by": "senior_analyst_2",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T07:23:27.869249",
+    "status": "read"
+  },
+  "WAZUH-651-005+0530-0": {
+    "read_by": "senior_analyst_2",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T07:30:21.867623",
+    "status": "read"
+  },
+  "WAZUH-60104-498+0530-0": {
+    "read_by": "current_user",
+    "action": "false_positive",
+    "timestamp": "2026-04-03T07:31:05.331106",
+    "status": "read"
+  },
+  "WAZUH-651-792+0530-2": {
+    "read_by": "escalation_team",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T07:31:25.449632",
+    "status": "read"
+  },
+  "WAZUH-60104-823+0530-0": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T08:16:41.410532",
+    "status": "read"
+  },
+  "WAZUH-5760-871+0530-7": {
+    "read_by": "senior_analyst_2",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T09:02:38.474751",
+    "status": "read"
+  },
+  "WAZUH-651-831+0530-0": {
+    "read_by": "incident_lead_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T09:04:10.474816",
+    "status": "read"
+  },
+  "WAZUH-652-153+0530-0": {
+    "read_by": "quick_close",
+    "action": "resolved",
+    "timestamp": "2026-04-03T09:04:38.610346",
+    "status": "read"
+  },
+  "WAZUH-651-182+0530-5": {
+    "read_by": "senior_analyst_2",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T09:12:00.641400",
+    "status": "read"
+  },
+  "WAZUH-651-003+0530-26": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T09:14:18.261836",
+    "status": "read"
+  },
+  "WAZUH-651-196+0530-2": {
+    "read_by": "incident_lead_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T09:16:35.837459",
+    "status": "read"
+  },
+  "WAZUH-652-371+0530-0": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T09:30:34.291694",
+    "status": "read"
+  },
+  "WAZUH-652-422+0530-0": {
+    "read_by": "quick_close",
+    "action": "resolved",
+    "timestamp": "2026-04-03T09:31:30.875425",
+    "status": "read"
+  },
+  "WAZUH-651-137+0530-12": {
+    "read_by": "senior_analyst_1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-03T10:11:50.879772",
+    "status": "read"
+  },
+  "WAZUH-60104-728+0530-0": {
+    "read_by": "test",
+    "action": "resolved",
+    "timestamp": "2026-04-03T10:41:26.406096",
+    "status": "read"
+  },
+  "WAZUH-60104-738+0530-0": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.810371",
+    "status": "read"
+  },
+  "WAZUH-60104-656+0530-1": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.846212",
+    "status": "read"
+  },
+  "WAZUH-60104-221+0530-2": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.872090",
+    "status": "read"
+  },
+  "WAZUH-60104-139+0530-3": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.895464",
+    "status": "read"
+  },
+  "WAZUH-60104-275+0530-24": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.917884",
+    "status": "read"
+  },
+  "WAZUH-60104-236+0530-25": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.944392",
+    "status": "read"
+  },
+  "WAZUH-60642-418+0530-26": {
+    "read_by": "bulk_update",
+    "action": "ignored",
+    "timestamp": "2026-04-07T07:29:22.969664",
+    "status": "read"
+  },
+  "WAZUH-651-004+0530-0": {
+    "read_by": "analyst1",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-07T08:18:40.182924",
+    "status": "read"
+  },
+  "WAZUH-651-878+0530-1": {
+    "read_by": "analyst",
+    "action": "assigned",
+    "timestamp": "2026-04-08T09:09:33.243702",
+    "status": "read"
+  },
+  "WAZUH-651-878+0530-7": {
+    "read_by": "analyst",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-08T09:10:42.999754",
+    "status": "read"
+  },
+  "WAZUH-651-946+0530-13": {
+    "read_by": "analyst3",
+    "action": "assigned",
+    "timestamp": "2026-04-08T09:31:47.050384",
+    "status": "read"
+  },
+  "WAZUH-651-253+0530-0": {
+    "read_by": "analyst3",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-08T09:35:56.127405",
+    "status": "read"
+  },
+  "WAZUH-60104-371+0530-0": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T10:06:47.159805",
+    "status": "read"
+  },
+  "WAZUH-60104-283+0530-1": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T10:06:47.199546",
+    "status": "read"
+  },
+  "WAZUH-60104-019+0530-2": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T10:06:47.225215",
+    "status": "read"
+  },
+  "WAZUH-60104-975+0530-3": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T10:06:47.252727",
+    "status": "read"
+  },
+  "WAZUH-651-592+0530-2": {
+    "read_by": "analyst3",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-08T10:28:24.810026",
+    "status": "read"
+  },
+  "WAZUH-80059-x97lbJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T11:42:57.300055",
+    "status": "read"
+  },
+  "WAZUH-60104-bd7kbJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T11:43:28.641373",
+    "status": "read"
+  },
+  "WAZUH-31410-Id7jbJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-08T11:43:51.203210",
+    "status": "read"
+  },
+  "WAZUH-651-tt7pbJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-08T11:46:46.010712",
+    "status": "read"
+  },
+  "WAZUH-TEST-NOTREAL": {
+    "read_by": "Basavara Halli",
+    "action": "assigned",
+    "timestamp": "2026-04-08T11:58:48.926607",
+    "status": "read"
+  },
+  "WAZUH-60104-kN_1bJ0BTnXy": {
+    "read_by": "Basavara Halli",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-08T11:59:46.172960",
+    "status": "read"
+  },
+  "WAZUH-652-Ot_7bJ0BTnXy": {
+    "read_by": "Basavara Halli",
+    "action": "false_positive",
+    "timestamp": "2026-04-08T12:05:08.295396",
+    "status": "read"
+  },
+  "WAZUH-652-3N_8bJ0BTnXy": {
+    "read_by": "Basavara Halli",
+    "action": "false_positive",
+    "timestamp": "2026-04-08T12:07:03.061400",
+    "status": "read"
+  },
+  "WAZUH-31410-pt__bJ0BTnXy": {
+    "read_by": "Basavara Halli",
+    "action": "false_positive",
+    "timestamp": "2026-04-08T12:09:34.804644",
+    "status": "read"
+  },
+  "WAZUH-60104-pezbcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:37.054617",
+    "status": "read"
+  },
+  "WAZUH-60104-pOzbcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:38.753349",
+    "status": "read"
+  },
+  "WAZUH-60104-3ezacJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:42.782028",
+    "status": "read"
+  },
+  "WAZUH-60104-3uzacJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:41.020019",
+    "status": "read"
+  },
+  "WAZUH-60104-3-zZcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:43.686957",
+    "status": "read"
+  },
+  "WAZUH-60104-3uzZcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:44.376909",
+    "status": "read"
+  },
+  "WAZUH-60104-OuzYcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:45.431342",
+    "status": "read"
+  },
+  "WAZUH-60104-OezYcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:46.142586",
+    "status": "read"
+  },
+  "WAZUH-80059-y-zccJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:35.748063",
+    "status": "read"
+  },
+  "WAZUH-80059-yuzccJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:36.391800",
+    "status": "read"
+  },
+  "WAZUH-80059-luzacJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:39.365285",
+    "status": "read"
+  },
+  "WAZUH-60104-eevUcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:46.860670",
+    "status": "read"
+  },
+  "WAZUH-60104-eOvUcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:47.575131",
+    "status": "read"
+  },
+  "WAZUH-60104-5evUcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:48.294435",
+    "status": "read"
+  },
+  "WAZUH-60104-5OvUcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:49.098964",
+    "status": "read"
+  },
+  "WAZUH-60104-VevScJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:49.818585",
+    "status": "read"
+  },
+  "WAZUH-60104-VOvScJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:50.649476",
+    "status": "read"
+  },
+  "WAZUH-60104-MOvScJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:52.483809",
+    "status": "read"
+  },
+  "WAZUH-60104-MevScJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:53.222974",
+    "status": "read"
+  },
+  "WAZUH-60104-JOvOcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:54.950000",
+    "status": "read"
+  },
+  "WAZUH-60104-I-vOcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:55.695975",
+    "status": "read"
+  },
+  "WAZUH-60104-huvNcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:56.451832",
+    "status": "read"
+  },
+  "WAZUH-60104-hevNcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:57.182024",
+    "status": "read"
+  },
+  "WAZUH-60104-_uvMcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:57.937497",
+    "status": "read"
+  },
+  "WAZUH-60104-_evMcJ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-09T06:12:58.654895",
+    "status": "read"
+  },
+  "WAZUH-31516-4u0ucZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-09T09:23:32.245905",
+    "status": "read"
+  },
+  "WAZUH-550-jPzxdZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:07:55.206739",
+    "status": "read"
+  },
+  "WAZUH-550-4PzxdZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:08:44.035666",
+    "status": "read"
+  },
+  "WAZUH-550-MPwAdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:08:44.704387",
+    "status": "read"
+  },
+  "WAZUH-550-ivwXdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:08:45.341992",
+    "status": "read"
+  },
+  "WAZUH-550-gfvndZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:08:46.001375",
+    "status": "read"
+  },
+  "WAZUH-550-v_vndZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:08:46.709681",
+    "status": "read"
+  },
+  "WAZUH-550-L_wAdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:09:12.907539",
+    "status": "read"
+  },
+  "WAZUH-550-3_zxdZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:09:13.838635",
+    "status": "read"
+  },
+  "WAZUH-550-3vzxdZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:10:43.261907",
+    "status": "read"
+  },
+  "WAZUH-550-LfwAdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:30:50.512600",
+    "status": "read"
+  },
+  "WAZUH-550-3fzxdZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:31:08.461917",
+    "status": "read"
+  },
+  "WAZUH-550-LvwAdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:31:19.334963",
+    "status": "read"
+  },
+  "WAZUH-550-vvvndZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:32:03.695974",
+    "status": "read"
+  },
+  "WAZUH-550-F_zwdZ0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:32:04.513388",
+    "status": "read"
+  },
+  "WAZUH-550-LPwAdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "false_positive",
+    "timestamp": "2026-04-10T07:32:05.336806",
+    "status": "read"
+  },
+  "WAZUH-40704-iPw9dp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-10T07:43:24.665576",
+    "status": "read"
+  },
+  "WAZUH-31101-jfwUdp0BTnXy": {
+    "read_by": "analyst3",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-10T07:44:30.204780",
+    "status": "read"
+  },
+  "WAZUH-40704-uAFOhp0BYN3h": {
+    "read_by": "analyst3",
+    "action": "ignored",
+    "timestamp": "2026-04-13T11:14:40.386872",
+    "status": "read"
+  },
+  "WAZUH-5710-cvE0ip0BBcmB": {
+    "read_by": "analyst3",
+    "action": "promoted_to_incident",
+    "timestamp": "2026-04-14T05:16:10.339556",
+    "status": "read"
+  },
+  "WAZUH-92058-c_OWip0BBcmB": {
+    "read_by": "test_user_simple",
+    "action": "assigned",
+    "timestamp": "2026-04-14T06:11:33.596179",
+    "status": "read"
+  }
+}
